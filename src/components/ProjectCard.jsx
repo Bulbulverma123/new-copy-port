@@ -1,9 +1,19 @@
 // import { span } from 'framer-motion/client'
 import React from 'react'
 
-const ProjectCard = ({title, description, image, tech}) => {
+const ProjectCard = ({title, description, image, tech, demo}) => {
+  const hasLiveDemo = Boolean(demo && demo !== "#");
+
+  const handleCardClick = () => {
+    if (hasLiveDemo) {
+      window.open(demo, "_blank", "noopener,noreferrer");
+    }
+  };
+
   return (
-    <div className='bg-dark-300 rounded-2xl overflow-hidden hover:-translate-y-2 
+    <div
+      onClick={handleCardClick}
+      className='bg-dark-300 rounded-2xl overflow-hidden hover:-translate-y-2 
     transition duration-300 cursor-pointer relative'>
         <img src={image} alt={title} className='w-full h-36 object-cover'/>
          {title === "FileMoon" && (
@@ -23,7 +33,12 @@ const ProjectCard = ({title, description, image, tech}) => {
              </div>
              <div className='flex justify-center'>
             <a
-              href="#projects"
+              href={hasLiveDemo ? demo : "#projects"}
+              target={hasLiveDemo ? "_blank" : undefined}
+              rel={hasLiveDemo ? "noopener noreferrer" : undefined}
+              onClick={(e) => {
+                if (hasLiveDemo) e.stopPropagation();
+              }}
               className="inline-block mt-4 px-4 py-2 text-sm border border-white rounded-lg 
                font-medium hover:bg-white hover:text-black transition "
              >

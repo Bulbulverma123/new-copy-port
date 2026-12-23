@@ -135,8 +135,8 @@ const Contact = () => {
             <div className='pt-4'>
               <h3 className='text-lg font-semibold mb-4'>Follow Me</h3>
               <div className='flex space-x-4'>
-                <a href="#" className='w-12 h-12 border border-white text-white rounded-md bg-transparent flex items-center justify-center hover:bg-white hover:text-black transition duration-300'><FaGithub /></a>
-                <a href="#" className='w-12 h-12 border border-white text-white rounded-md bg-transparent flex items-center justify-center hover:bg-white hover:text-black transition duration-300'><FaLinkedin /></a>
+                <a href="https://github.com/Bulbulverma123" target="_blank" rel="noopener noreferrer" className='w-12 h-12 border border-white text-white rounded-md bg-transparent flex items-center justify-center hover:bg-white hover:text-black transition duration-300'><FaGithub /></a>
+                <a href="https://www.linkedin.com/in/bulbul-verma-66024b365" target="_blank" rel="noopener noreferrer" className='w-12 h-12 border border-white text-white rounded-md bg-transparent flex items-center justify-center hover:bg-white hover:text-black transition duration-300'><FaLinkedin /></a>
                 <a href="#" className='w-12 h-12 border border-white text-white rounded-md bg-transparent flex items-center justify-center hover:bg-white hover:text-black transition duration-300'><FaFacebook /></a>
               </div>
             </div>
